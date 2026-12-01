@@ -4,7 +4,7 @@
 
 - **전공**: 스마트IoT (공학계열)
 - **관심 직군**: 기술영업(SE) · 현장 기술지원(FAE) · 솔루션/고객성공 엔지니어(CE)
-- **GitHub**: [https://github.com/JUSTBOOM03](https://github.com/JUSTBOOM03)
+- **GitHub**: [https://github.com/W00JIN-Choi](https://github.com/W00JIN-Choi)
 - **Email**: ap7981@naver.com
 
 ---
@@ -23,10 +23,10 @@
 
 | # | 프로젝트 | 유형 | 핵심 기술 / 키워드 | 본인 역할 및 핵심 내용 | 바로가기 |
 | :-: | :--- | :---: | :--- | :--- | :---: |
-| **01** | **스마트 윈도우 & 가상 공기청정기** | 개인 | `ESP32-S3` `MQTT` `Node.js` `MongoDB` `Socket.io` `Java` | OpenAPI 429 방어 캐싱·Fallback, **실시간↔가상 시뮬레이션 모드** 전환, 실물 서보·LCD 제어 | [IoTNetwork](https://github.com/JUSTBOOM03/IoTNetwork) |
-| **02** | **조도센서 기반 스마트 커튼 개폐 장치** | 개인 | `Raspberry Pi` `I2C` `PWM` `CoAP` `Java Swing` | GY-30·LCD I2C 버스 공유, SG90 PWM 각도 제어, CoAP(GET/PUT/Observe) 원격·자동 제어 | [EmbeddedSystem](https://github.com/JUSTBOOM03/EmbeddedSystem) |
+| **01** | **스마트 윈도우 & 가상 공기청정기** | 개인 | `ESP32-S3` `MQTT` `Node.js` `MongoDB` `Socket.io` `Java` | OpenAPI 429 방어 캐싱·Fallback, **실시간↔가상 시뮬레이션 모드** 전환, 실물 서보·LCD 제어 | [IoTNetwork](https://github.com/W00JIN-Choi/IoTNetwork) |
+| **02** | **조도센서 기반 스마트 커튼 개폐 장치** | 개인 | `Raspberry Pi` `I2C` `PWM` `CoAP` `Java Swing` | GY-30·LCD I2C 버스 공유, SG90 PWM 각도 제어, CoAP(GET/PUT/Observe) 원격·자동 제어 | [EmbeddedSystem](https://github.com/W00JIN-Choi/EmbeddedSystem) |
 | **03** | **FreightOn — 화물운송 중개 플랫폼** | 팀 (5인) | `서비스 기획` `UX 설계` `JWT/HttpOnly` `AI 프로토타이핑` | **화주·1인 차주·관리자 3자 구조 기획**, 사용자 불편 개선 UX, 토큰·쿠키 보안 원리 이해 및 AI 프로토타이핑 | [상세 보기](./projects/freighton/README.md) · [팀 레포](https://github.com/gmeag01/FreightShippingPlatformProject-) |
-| **04** | **Hi-Cardi ECG 생체신호 상태 분류** | 개인 | `Hi-Cardi(250Hz)` `Python` `신호 전처리` `ML` | 패치 이탈·움직임·중복 패킷 정제, **1:1 Delta 정규화**, 세션 Hold-out, S5 피로 역전 현상 원인 규명 | [wearable-device-ml](https://github.com/JUSTBOOM03/wearable-device-ml) |
+| **04** | **Hi-Cardi ECG 생체신호 상태 분류** | 개인 | `Hi-Cardi(250Hz)` `Python` `신호 전처리` `ML` | 패치 이탈·움직임·중복 패킷 정제, **1:1 Delta 정규화**, 세션 Hold-out, S5 피로 역전 현상 원인 규명 | [wearable-device-ml](https://github.com/W00JIN-Choi/wearable-device-ml) |
 | **05** | **서울 아르바이트 성향 추천 서비스** | 팀 (4인) | `서비스 기획` `K-Means` `성향 매칭` | 초보 구직자 필터 피로 해결을 위한 **MBTI형 성향 질문 → K-Means 4대 유형 매칭** 기획 | [상세 보기](./projects/alba-recommend/README.md) · [서비스](https://alba-recommend.vercel.app/) |
 
 ---
