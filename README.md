@@ -5,7 +5,7 @@
 - **전공**: 스마트IoT (공학계열)
 - **관심 직군**: 기술영업(SE) · 현장 기술지원(FAE) · 솔루션/고객성공 엔지니어(CE)
 - **GitHub**: [https://github.com/JUSTBOOM03](https://github.com/JUSTBOOM03)
-- **Email**: *(본인 이메일 입력)*
+- **Email**: ap7981@naver.com
 
 ---
 
